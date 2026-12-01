@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T20:23:30.144508+00:00",
+  "generatedAt": "2026-12-01T20:24:44.677661+00:00",
   "sourceModifiedAt": "2026-11-25T05:51:01+00:00",
   "kpis": {
     "housekeeping": {
@@ -244,6 +244,11 @@
           "week": 48,
           "value_92m": 0.9,
           "value_12m": null
+        },
+        {
+          "week": 49,
+          "value_92m": 0.9,
+          "value_12m": null
         }
       ]
     },
@@ -319,6 +324,10 @@
       {
         "label": 18,
         "value": 0.9987
+      },
+      {
+        "label": 19,
+        "value": 1
       }
     ],
     "container-george": [
