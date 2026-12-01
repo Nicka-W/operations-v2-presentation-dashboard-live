@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-01T20:57:29.414310+00:00",
-  "sourceModifiedAt": "2026-12-01T20:53:52+00:00",
+  "generatedAt": "2026-12-01T20:58:29.497310+00:00",
+  "sourceModifiedAt": "2026-12-01T20:56:21+00:00",
   "kpis": {
     "housekeeping": {
       "average": 0.77,
@@ -563,23 +563,27 @@
       },
       {
         "label": 44,
-        "value": 0.385
+        "value": 0.542
       },
       {
         "label": 45,
-        "value": 0.462
+        "value": 0.385
       },
       {
         "label": 46,
-        "value": 0.4
+        "value": 0.423
       },
       {
         "label": 47,
-        "value": 0.237
+        "value": 0.406
       },
       {
         "label": 48,
-        "value": 0.132
+        "value": 0.409
+      },
+      {
+        "label": 49,
+        "value": 0.364
       }
     ],
     "dispatch-accuracy": [
