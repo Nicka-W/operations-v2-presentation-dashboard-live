@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T20:38:35.962493+00:00",
+  "generatedAt": "2026-12-01T20:39:36.275312+00:00",
   "sourceModifiedAt": "2026-12-01T20:33:59+00:00",
   "kpis": {
     "housekeeping": {
@@ -956,13 +956,13 @@
       },
       {
         "month": "Nov",
-        "assembled": 2,
+        "assembled": 3,
         "backorders": 3,
-        "fill_rate": -0.5
+        "fill_rate": 0
       },
       {
         "month": "Dec",
-        "assembled": null,
+        "assembled": 0,
         "backorders": null,
         "fill_rate": null
       }
