@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T20:37:35.211846+00:00",
+  "generatedAt": "2026-12-01T20:38:35.962493+00:00",
   "sourceModifiedAt": "2026-12-01T20:33:59+00:00",
   "kpis": {
     "housekeeping": {
@@ -889,8 +889,8 @@
         "month": "Dec",
         "y2024": 1199,
         "y2025": 2067,
-        "y2026_cpt": null,
-        "y2026_george": null
+        "y2026_cpt": 297,
+        "y2026_george": 59
       }
     ],
     "assembly-backorders": [
