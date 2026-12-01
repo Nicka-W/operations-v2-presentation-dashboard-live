@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T20:34:35.464162+00:00",
+  "generatedAt": "2026-12-01T20:36:38.053846+00:00",
   "sourceModifiedAt": "2026-12-01T20:33:59+00:00",
   "kpis": {
     "housekeeping": {
@@ -783,28 +783,28 @@
     "sku-share": [
       {
         "picker": "Ali",
-        "count": 0,
-        "share": 0
+        "count": 79,
+        "share": 0.09059633027522936
       },
       {
         "picker": "Angelo",
         "count": 88,
-        "share": 0.03188405797101449
+        "share": 0.10091743119266056
       },
       {
         "picker": "Charlie",
         "count": 312,
-        "share": 0.11304347826086956
+        "share": 0.3577981651376147
       },
       {
         "picker": "Bongani",
-        "count": 1324,
-        "share": 0.4797101449275362
+        "count": 244,
+        "share": 0.2798165137614679
       },
       {
         "picker": "Endwell",
-        "count": 1036,
-        "share": 0.3753623188405797
+        "count": 149,
+        "share": 0.17087155963302753
       }
     ],
     "sku-monthly": [
