@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T05:42:30.593632+00:00",
-  "sourceModifiedAt": "2026-12-02T05:35:29+00:00",
+  "generatedAt": "2026-12-02T05:43:30.362787+00:00",
+  "sourceModifiedAt": "2026-12-02T05:41:16.771713+00:00",
   "kpis": {
     "housekeeping": {
       "average": 0.77,
@@ -788,27 +788,27 @@
       {
         "picker": "Ali",
         "count": 79,
-        "share": 0.09059633027522936
+        "share": 0.0905963302752294
       },
       {
         "picker": "Angelo",
         "count": 88,
-        "share": 0.10091743119266056
+        "share": 0.100917431192661
       },
       {
         "picker": "Charlie",
         "count": 312,
-        "share": 0.3577981651376147
+        "share": 0.357798165137615
       },
       {
         "picker": "Bongani",
         "count": 244,
-        "share": 0.2798165137614679
+        "share": 0.279816513761468
       },
       {
         "picker": "Endwell",
         "count": 149,
-        "share": 0.17087155963302753
+        "share": 0.170871559633028
       }
     ],
     "sku-monthly": [
@@ -902,43 +902,43 @@
         "month": "Jan",
         "assembled": 14,
         "backorders": 1,
-        "fill_rate": 0.9285714285714286
+        "fill_rate": 0.928571428571429
       },
       {
         "month": "Feb",
         "assembled": 12,
         "backorders": 5,
-        "fill_rate": 0.5833333333333333
+        "fill_rate": 0.583333333333333
       },
       {
         "month": "Mar",
         "assembled": 36,
         "backorders": 6,
-        "fill_rate": 0.8333333333333334
+        "fill_rate": 0.833333333333333
       },
       {
         "month": "Apr",
         "assembled": 22,
         "backorders": 10,
-        "fill_rate": 0.5454545454545454
+        "fill_rate": 0.545454545454545
       },
       {
         "month": "May",
         "assembled": 48,
         "backorders": 25,
-        "fill_rate": 0.47916666666666663
+        "fill_rate": 0.479166666666667
       },
       {
         "month": "Jun",
         "assembled": 24,
         "backorders": 8,
-        "fill_rate": 0.6666666666666667
+        "fill_rate": 0.666666666666667
       },
       {
         "month": "Jul",
         "assembled": 31,
         "backorders": 6,
-        "fill_rate": 0.8064516129032258
+        "fill_rate": 0.806451612903226
       },
       {
         "month": "Aug",
@@ -956,19 +956,19 @@
         "month": "Oct",
         "assembled": 6,
         "backorders": 2,
-        "fill_rate": 0.6666666666666667
+        "fill_rate": 0.666666666666667
       },
       {
         "month": "Nov",
         "assembled": 3,
         "backorders": 5,
-        "fill_rate": -0.6666666666666667
+        "fill_rate": -0.666666666666667
       },
       {
         "month": "Dec",
         "assembled": 0,
         "backorders": 2,
-        "fill_rate": null
+        "fill_rate": 0
       }
     ]
   },
